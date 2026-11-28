@@ -24,7 +24,7 @@ jobs:
           # Teljes történet: az időgép commit-linkje a manifesztet LÉTREHOZÓ
           # commitra mutat, és azt sekély klónból nem lehet kikeresni.
           fetch-depth: 0
-      - uses: astral-sh/setup-uv@bec219d24cd3e171d82865faccec33120bb574f4 # v10.1.0
+      - uses: astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d # v10.4.0
         with:
           enable-cache: true
       - name: Megjelenítési JSON-ok
